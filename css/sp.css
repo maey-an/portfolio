@@ -4,9 +4,9 @@
 
 /*ヘッダー*/
 
-.pc_nav,
-.pc_nav2,
-.pc_nav3 {
+.pc_nav ul,
+.pc_nav2 ul,
+.pc_nav3 ul {
 	display: none !important;
 }
 
