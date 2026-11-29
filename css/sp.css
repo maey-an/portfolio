@@ -97,7 +97,7 @@ header {
 .sp-menu__content {
   width: 100%;
   height: auto;
-  max-height: 100vh;
+  max-height: 75vh;
   position: fixed;
   top: 0;
   left: 100%;
