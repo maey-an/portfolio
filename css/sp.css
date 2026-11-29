@@ -66,7 +66,7 @@ header {
 }
 
 #sp-menu__check {
-  display: none;
+  display: none!important;
 }
 
 #sp-menu__check:checked ~ .sp-menu__box span {
