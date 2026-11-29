@@ -103,8 +103,6 @@ header {
   left: 100%;
   z-index: 9990;
   background-color: rgba(25, 16, 10, 0.68);
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
   border-radius: 0 0 12px 12px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
   transition: all 0.4s ease;
