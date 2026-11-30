@@ -293,6 +293,18 @@ header {
   padding-bottom: 8px;
 }
 
+.store_mind {
+  width: 75%;
+  margin-top: 35px;
+  margin-bottom: 15px;
+  font-size: 11px;
+  justify-content: flex-end;
+}
+
+.store_mind p {
+  margin-left: 6px;
+}
+  
 .footer_box {
   width: 75%;
   flex-direction: column;
