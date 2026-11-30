@@ -258,6 +258,10 @@ header {
   display: block;
 }
 
+.sub_box a:last-child img {
+  width: 125px;
+}
+
 .info_container {
   margin-top: 60px;
   margin-bottom: 60px;
