@@ -296,34 +296,31 @@ body{
 
 
 /*boxA-B-C*/
-.boxA{
-	margin:0 auto;
-	width:100%;
-	max-width:1080px;
-	display:flex;
-	justify-content:space-between;
-	margin-top:200px;
-	margin-bottom:200px;
+.boxA,
+.boxB,
+.boxC {
+  margin: 0 auto;
+  width: 90%;
+  max-width: 1080px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px; /* 写真と文章の間にしっかり50pxの隙間を空ける */
 }
 
-.boxB{
-	margin:0 auto;
-	width:100%;
-	max-width:1080px;
-	display:flex;
-	justify-content:space-between;
-	margin-top:100px;
-	margin-bottom:200px;
+.boxA {
+  margin-top: 150px;
+  margin-bottom: 150px;
 }
 
-.boxC{
-	margin:0 auto;
-	width:100%;
-	max-width:1080px;
-	display:flex;
-	justify-content:space-between;
-	margin-top:100px;
-	margin-bottom:400px;
+.boxB {
+  margin-top: 100px;
+  margin-bottom: 150px;
+}
+
+.boxC {
+  margin-top: 100px;
+  margin-bottom: 320px;
 }
 /*boxA-B-C*/
 
