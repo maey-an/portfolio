@@ -237,13 +237,12 @@ header {
 }
 
 .sub_box {
-  width: 75%;
+  width: 90%;
   margin: 0 auto !important;
   display: flex;
   justify-content: center;
   align-items: flex-end;
   gap: 50px;
-}
 }
 
 .sub_box a {
@@ -259,8 +258,8 @@ header {
   display: block;
 }
 
-.sub_box a:last-child img {
-  width: 140px;
+.sub_box img[src*="beans"] {
+  width: 145px !important;
 }
 
 .info_container {
