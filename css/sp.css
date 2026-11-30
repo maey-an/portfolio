@@ -172,8 +172,9 @@ header {
 }
 
 .main_box p {
+  text-align:left;
   margin-top: 25px;
-  font-size: 13px;
+  font-size: 14px;
   line-height: 2.2;
 }
 
