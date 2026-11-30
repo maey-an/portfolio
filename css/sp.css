@@ -295,14 +295,20 @@ header {
 
 .store_mind {
   width: 75%;
-  margin-top: 35px;
-  margin-bottom: 15px;
-  font-size: 11px;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  display: flex;
   justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
 }
 
-.store_mind p {
-  margin-left: 6px;
+.store_mind p,
+.store_mind a {
+  font-size: 11px !important;
+  line-height: 1.4 !important;
+  margin: 0 !important;
+  padding: 0 !important;
 }
   
 .footer_box {
