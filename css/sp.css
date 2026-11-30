@@ -10,6 +10,7 @@
 }
 
 .pc_nav2 {
+  top: 0 !important;
   z-index: 9980;
 }
 
@@ -32,7 +33,7 @@ header {
 
 .sp-menu__box {
   position: fixed;
-  top: -100%;
+  top: 0;
   right: 0;
   display: flex;
   height: 50px;
@@ -43,10 +44,6 @@ header {
   background: transparent;
   cursor: pointer;
   transition: all 300ms ease;
-}
-
-.pc_nav2.is_show ~ .sp-menu .sp-menu__box {
-  top: 0;
 }
 
 .sp-menu__box span,
@@ -96,18 +93,19 @@ header {
 
 .sp-menu__content {
   width: 100%;
-  height: auto;
-  max-height: 75vh;
+  height: 65vh;
   position: fixed;
   top: 0;
   left: 100%;
   z-index: 9990;
-  background-color: #00000083;
+  background-color: #00000099;
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
   transition: all 0.4s ease;
 }
 
 .sp-menu__list {
-  padding: 65px 30px 200px;
+  padding: 65px 30px 35px;
   margin: 0;
 }
 
