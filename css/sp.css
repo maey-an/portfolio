@@ -295,7 +295,6 @@ header {
 
 .store_mind {
   width: 75%;
-  margin-top: 30px auto 10px !important;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -340,6 +339,16 @@ header {
 
 .footer_image img {
   width: 200px;
+}
+
+.scroll-infinity__item {
+  width: 150px;
+  margin: 10px;
+}
+
+.footer_container {
+  margin-top: 40px;
+  padding-top: 30px;
 }
 
 .copyright {
