@@ -159,7 +159,7 @@ header {
 }
 
 .main_box {
-  width: 88%;
+  width: 75%;
   margin-top: 60px;
 }
 
@@ -169,7 +169,7 @@ header {
 
 .main_box p {
   margin-top: 25px;
-  font-size: 14px;
+  font-size: 12px;
   line-height: 2.2;
 }
 }
