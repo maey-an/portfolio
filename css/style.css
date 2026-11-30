@@ -7,6 +7,7 @@ body{
 	height:auto;
 	margin:0;
 	padding:0;
+	overflow-x: hidden;
 }
 
 /*ナビメニュー*/
@@ -976,6 +977,7 @@ to{
 	background-color:#DCCAB3;
 	margin-top:100px;
 	padding-top:50px;
+	padding-bottom: 20px;
 }
 
 .footer_box{
