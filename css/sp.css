@@ -252,6 +252,7 @@ header {
 
 .sub_box img {
   width: 80％;
+  max-width:100px;
   height: auto;
   margin: 0 !important;
   display: block;
