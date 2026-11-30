@@ -157,4 +157,19 @@ header {
   transform: translate(-50%, -50%);
   width: 60%;
 }
+
+.main_box {
+  width: 88%;
+  margin-top: 60px;
+}
+
+.main_box h1 {
+  font-size: 22px;
+}
+
+.main_box p {
+  margin-top: 25px;
+  font-size: 14px;
+  line-height: 2.2;
+}
 }
