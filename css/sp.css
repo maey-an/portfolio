@@ -324,6 +324,7 @@ header {
 .footer_text {
   max-width: 100%;
   padding-left: 0;
+  text-align: center;
 }
 
 .footer_text p {
