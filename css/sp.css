@@ -272,21 +272,25 @@ header {
 .info_box h2 {
   width: 100%;
   text-align: left;
+  font-size: 16px; 
   margin-bottom: 15px;
 }
 
 .info_box table {
   width: 100%;
+  font-size: 12px;
 }
 
 .info_box table th {
-  width: 90px;
+  width: 80px; 
   text-align: left;
   vertical-align: top;
 }
 
 .info_box table td {
   width: auto;
+  line-height: 1.7;
+  padding-bottom: 8px;
 }
 
 .footer_box {
