@@ -245,11 +245,16 @@ header {
   gap: 30px;
 }
 
+.sub_box a {
+  display: block;
+  line-height: 0;
+}
+
 .sub_box img {
-  width: 35%;
-  max-width: 110px;
+  width: 80％;
   height: auto;
   margin: 0 !important;
+  display: block;
 }
 
 .info_container {
