@@ -310,4 +310,18 @@ header {
   font-size: 11px;
 }
 
+.fadein,
+.fade-in,
+.js-fade,
+.scroll-fade,
+.boxA,
+.boxB,
+.boxC,
+.box_picture,
+.box_picture2,
+.box_content,
+.main_box {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
 }
