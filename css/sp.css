@@ -295,10 +295,9 @@ header {
 
 .store_mind {
   width: 75%;
-  margin-top: 30px;
-  margin-bottom: 10px;
+  margin-top: 30px auto 10px;
   display: flex;
-  justify-content: flex-end;
+  justify-content: flex-center;
   align-items: center;
   gap: 8px;
 }
