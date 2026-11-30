@@ -241,8 +241,9 @@ header {
   margin: 0 auto !important;
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: flex-end;
   gap: 30px;
+}
 }
 
 .sub_box a {
