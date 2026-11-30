@@ -242,7 +242,7 @@ header {
   display: flex;
   justify-content: center;
   align-items: flex-end;
-  gap: 30px;
+  gap: 50px;
 }
 }
 
@@ -260,7 +260,7 @@ header {
 }
 
 .sub_box a:last-child img {
-  width: 125px;
+  width: 140px;
 }
 
 .info_container {
